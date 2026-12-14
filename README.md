@@ -1,8 +1,8 @@
 # 📊 Portfólio de Análise de Dados
 
-Repositório criado para reunir meus projetos e estudos na área de Análise de Dados.
+Este é um repositório de estudos e portfólio em construção na área de Análise de Dados. Os projetos serão adicionados aqui conforme forem publicados.
 
-Aqui compartilho projetos desenvolvidos utilizando diferentes ferramentas e tecnologias, buscando transformar dados em informações úteis para apoiar análises e tomadas de decisão.
+O objetivo é aplicar conhecimentos e ferramentas para transformar dados em informações úteis e apoiar análises e tomadas de decisão.
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -13,20 +13,18 @@ Aqui compartilho projetos desenvolvidos utilizando diferentes ferramentas e tecn
 - Power BI
 - Git e GitHub
 
-## 📂 Projetos
+## 📂 Projetos e estudos
 
 ### 📈 Análise de Vendas
-Projeto de análise de dados de vendas, envolvendo tratamento, limpeza, exploração e visualização dos dados.
+Estudo planejado para praticar análise de dados de vendas, incluindo tratamento, limpeza, exploração e visualização de dados.
 
-**Ferramentas:** Python, Pandas, Excel e Power BI.
+**Tecnologias previstas:** Python, Pandas, Excel e Power BI.
 
-### 🎯 LeadHunter
-Aplicação desenvolvida em Python para prospecção e organização de empresas, utilizando APIs e automação para coleta e tratamento de dados.
+### 🎯 [LeadHunter](https://github.com/Gbarcellosa/leadhunter)
+Aplicação em Python que consulta dados do OpenStreetMap por meio do Overpass e organiza empresas e contatos em um CRM local.
 
-**Ferramentas:** Python, APIs, Pandas, Excel e SQLite.
+**Tecnologias:** Python, OpenStreetMap/Overpass e SQLite.
 
 ## 🎯 Objetivo
 
 Estou construindo este portfólio como parte da minha evolução profissional na área de Dados, aplicando na prática os conhecimentos adquiridos em estudos, cursos e projetos.
-
-Novos projetos serão adicionados conforme meu aprendizado evoluir.
